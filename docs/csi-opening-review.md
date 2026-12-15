@@ -16,4 +16,12 @@ The reader found two vague references. Line 117 now names personal experience, v
 
 The reader reported no remaining blockers. The [comparison rows](../Analysis/data/csi-2019-2025-comparison.csv) give national changes of −5.91%, +7.70% and −11.84%. The [survey notes](crime-perception.md) distinguish two telephone samples from changes in the views of individual people. The offence comparison covers one year. The national and regional checks use separate releases as documented in [the source notes](csi-evidence.md).
 
-The existing Python snapshot, profile and comparison checks cover the retained data and avoid a change in source vintage. They verified 159 archived observations and 42 comparisons. The raw historical export remains unavailable. All table rows and 47 external or repository link destinations, including the seven figure paths, were preserved. The harness readability diagnostic estimated grade 9.6 and reading ease 51.9.
+The existing Python snapshot, profile and comparison checks cover the retained data and avoid a change in source vintage. They verified 159 archived observations and 42 comparisons. The raw historical export remains unavailable. All table rows and 47 external or repository link destinations, including the seven figure paths, were preserved. The harness readability diagnostic estimated grade 9.8 and reading ease 50.6.
+
+## Review after the survey comparison changed
+
+The independent PR reviewer flagged the contrast at line 109 because it could imply that a national danger survey and the CSI should agree. The revised opening states that their measures and periods differ. The following sentences retain the telephone percentages and give each comparison’s dates. Line 9 now explains that neither survey question measures police-reported crime severity directly.
+
+The reader had seen the corresponding French survey line before this repeat outline review and reported no remaining blocker.
+
+> Canada’s police-reported CSI fell 5.9% between 2019 and 2025, while violent CSI rose 7.7% and non-violent CSI fell 11.8%. Total CSI rose in seven provinces and territories and fell in six. The trend depends on the period and release used. Fewer break-ins contributed most to the 2024–2025 decline, but this cannot explain the full six-year change. The danger survey and CSI differ in meaning and time frame, so their trends cannot be compared directly.

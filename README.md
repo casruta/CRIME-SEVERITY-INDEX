@@ -6,7 +6,7 @@ Canada’s police-reported Crime Severity Index (CSI) fell **5.9% from 2019 to 2
 
 Total CSI rose in seven provinces and territories and fell in six between 2019 and 2025. The national decline also conceals differences among offences and changes in direction over time.
 
-Surveys about danger in Canada and crime near home measure different concerns. They cannot tell us how much each factor shaped public opinion.
+Surveys about danger in Canada and crime near home measure different concerns. Neither question directly measures the severity of crimes reported to police.
 
 [Provincial crime severity](#how-did-crime-severity-vary-across-canada) · [Public perceptions of crime](#how-do-perceptions-compare-with-recorded-crime) · [Data and methods](#how-can-we-compare-crime-severity-over-time) · [Reproduction](#how-can-readers-reproduce-the-analysis)
 
@@ -106,7 +106,7 @@ The published annual contributions for 2025 cannot tell us how much each offence
 
 ## How do perceptions compare with recorded crime?
 
-The share of telephone respondents who said Canada had become more dangerous over five years rose from **26% in 2018 to 49% in 2026**, even though total CSI was lower in 2025 than in 2019. The Canadian Security Intelligence Service (CSIS) asked about danger in general. Neither the periods nor the measures match those of the CSI. Other surveys asked about the national crime rate or crime near home.
+The danger survey and the CSI cover different periods and measure different things, so their trends cannot be compared directly. The Canadian Security Intelligence Service (CSIS) asked whether Canada had become more dangerous over five years. The share of telephone respondents who answered yes rose from **26% in 2018 to 49% in 2026**. The CSI comparison covers police-reported crime severity in 2019 and 2025. Other surveys asked about the national crime rate or crime near home.
 
 | Survey and measure | Result | Scope and uncertainty |
 | --- | --- | --- |

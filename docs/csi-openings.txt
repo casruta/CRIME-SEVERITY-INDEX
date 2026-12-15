@@ -16,7 +16,7 @@
 91. Total CSI fell in ten of 13 provinces and territories between 2000 and 2024, but rose in all 13 between 2014 and 2024.
 95. Fewer break-ins contributed most to Canada’s CSI decline from 2024 to 2025.
 105. The published annual contributions for 2025 cannot tell us how much each offence contributed to the CSI change from 2019 to 2025.
-109. The share of telephone respondents who said Canada had become more dangerous over five years rose from 26% in 2018 to 49% in 2026, even though total CSI was lower in 2025 than in 2019.
+109. The danger survey and the CSI cover different periods and measure different things, so their trends cannot be compared directly.
 117. The surveys cannot establish how much personal experience, visible disorder or news coverage shaped Canadians’ perceptions.
 121. Readers can reproduce the analysis from the committed cleaned data, but rebuilding the historical CSV from raw data requires the original archived export.
 133. The analysis notebook generates Figures 2 and 4–7 and exports the values for each regional panel.

@@ -2,24 +2,24 @@
 
 Canada’s police-reported Crime Severity Index (CSI) fell **5.9% from 2019 to 2025**, with a **7.7%** rise in violent CSI and an **11.8%** drop in non-violent CSI. The comparison starts in the last full calendar year before COVID-19 and ends in the latest year available. [Statistics Canada, 2025 release](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm) · [Comparison data](Analysis/data/csi-2019-2025-comparison.csv)
 
-## Did crime severity fall everywhere in Canada?
+## Crime severity since 2019
 
 Total CSI rose in seven provinces and territories and fell in six between 2019 and 2025. The national decline also conceals differences among offences and changes in direction over time.
 
 Surveys about danger in Canada and crime near home measure different concerns. Neither question directly measures the severity of crimes reported to police.
 
-[Provincial crime severity](#how-did-crime-severity-vary-across-canada) · [Public perceptions of crime](#how-do-perceptions-compare-with-recorded-crime) · [Data and methods](#how-can-we-compare-crime-severity-over-time) · [Reproduction](#how-can-readers-reproduce-the-analysis)
+[Provincial crime severity](#crime-severity-across-canada) · [Public perceptions of crime](#perceptions-and-recorded-crime) · [Data and methods](#data-and-methods) · [Reproduction](#reproducing-the-analysis)
 
-## How can we compare crime severity over time?
+## Data and methods
 
 - Comparing 2019 and 2025 within one release keeps revisions from distorting the difference. Both years come from Statistics Canada’s July 22, 2026 release of the Uniform Crime Reporting Survey, table 35-10-0026-01. The extract contains 84 observations across Canada, ten provinces, three territories, and the total, violent, and non-violent indices. [Published table](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601) · [Source extract](Analysis/data/statcan-csi-2019-2025.csv)
 - Statistics Canada revised Canada’s 2024 total CSI from 77.9 to 78.8 between its July 2025 and July 2026 releases. Figures 2–7 use only the archived July 22, 2025 release, covering 1998–2024 nationally. The regional comparisons start in 2000 so every province and territory has a common period after Nunavut separated from the Northwest Territories. [Historical source checks](docs/csi-evidence.md) · [Territorial definitions](https://www150.statcan.gc.ca/n1/pub/85-002-x/2016001/article/14642-eng.htm) · [Revised national series](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/cg-a001-eng.htm)
 - The CSI gives more weight to serious offences and accounts for population size. Statistics Canada derives the weights from sentencing data. It adds up weighted police-reported incidents, divides by the July 1 population estimate and expresses the result relative to Canada in **2006 = 100**. Subtracting the earlier index value from the later one gives the change in points. Dividing that difference by the earlier value and multiplying by 100 gives the percentage change. We round only after calculating from source values. [CSI methodology](https://www.statcan.gc.ca/en/statistical-programs/document/3302_D16_V1)
 - Comparing 2019 and 2025 cannot establish what caused the changes. Offending, population, reporting, enforcement and recording practices can all change. Each survey measures beliefs or experiences for the population, time period and question it covers. [Survey evidence and design](docs/crime-perception.md)
 
-## How did crime severity vary across Canada?
+## Crime severity across Canada
 
-### How did the national indices change between 2019 and 2025?
+### National indices, 2019–2025
 
 Canada’s total CSI fell from **79.7 in 2019 to 75.0 in 2025**, with a dip in 2020 and a rebound through 2023. Violent CSI rose from **90.2 to 97.2** over the full period, while non-violent CSI fell from **75.8 to 66.8**. [National series, July 2026 release](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/cg-a001-eng.htm) · [Exact observations and changes](Analysis/data/csi-2019-2025-comparison.csv)
 
@@ -46,7 +46,7 @@ Canada’s total CSI fell from **79.7 in 2019 to 75.0 in 2025**, with a dip in 2
 
 From 2019 to 2025, British Columbia’s total CSI fell **11.1%** while its violent CSI rose **7.2%**. In Quebec, violent CSI rose **30.2%** while non-violent CSI fell **2.7%**. Each change uses that series’ own 2019 value. [Comparison data](Analysis/data/csi-2019-2025-comparison.csv)
 
-### How does Canada’s 2024 CSI compare with earlier years?
+### National trend, 1998–2024
 
 ![Total CSI in Canada from 1998 to 2024. The series fell from 118.8 to a low of 66.9 in 2014, rebounded, and ended at 77.9.](Analysis/plots/01_national_trend.png)
 
@@ -60,7 +60,7 @@ From 2019 to 2025, British Columbia’s total CSI fell **11.1%** while its viole
 
 **Figure 4.** From 1998 to 2024, Canada’s non-violent CSI fell from **126.9 to 69.8**, while violent CSI rose from **97.8 to 99.9**. Each line uses its own Canadian reference of 100 in 2006. Estimating offence contributions requires the underlying weighted observations. [Plotted component data](Analysis/plots/06_national_csi_series.csv) · [Archived source](https://www150.statcan.gc.ca/n1/daily-quotidien/250722/cg-a001-eng.htm)
 
-### How did provincial and territorial trends differ?
+### Provincial and territorial trends
 
 ![Thirteen panels show annual total CSI from 2000 to 2024 with a dashed Canada reference. Each panel uses its own vertical scale.](Analysis/plots/02_provincial_trends.png)
 
@@ -90,7 +90,7 @@ From 2019 to 2025, British Columbia’s total CSI fell **11.1%** while its viole
 
 **Figure 7.** Total CSI fell in ten of 13 provinces and territories between 2000 and 2024, but rose in all 13 between 2014 and 2024. Bar length shows the change in index points since 2000. Labels also give the percentage change since 2000. Alberta went from **111.29 to 95.63**, down **15.66 points** or **14.1%**. [Exact inputs and calculations](Analysis/data/csi-provincial-changes.csv) · [Archived 2014–2024 comparison](https://www150.statcan.gc.ca/n1/daily-quotidien/250722/t003a-eng.htm)
 
-### Which offences contributed to Canada’s CSI decline in 2025?
+### Offences behind the decline
 
 Fewer break-ins contributed most to Canada’s CSI decline from **2024 to 2025**. The police-reported rate of breaking and entering fell in all provinces and territories. More shoplifting of $5,000 or under partly offset the national decline. The table compares 2019 and 2025 rates from one release in incidents per 100,000 people. [Latest annual analysis](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm) · [Source table and downloadable data](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/cg-a004-eng.htm)
 
@@ -104,7 +104,7 @@ Fewer break-ins contributed most to Canada’s CSI decline from **2024 to 2025**
 
 The published annual contributions for 2025 cannot tell us how much each offence contributed to the CSI change from 2019 to 2025. The rates give context for individual offences. A complete breakdown by offence and jurisdiction requires matched counts, weights, population denominators and index calibration. The [offence evidence notes](docs/csi-offence-evidence.md) give geographic details from the older release and document the limits.
 
-## How do perceptions compare with recorded crime?
+## Perceptions and recorded crime
 
 The danger survey and the CSI cover different periods and measure different things, so their trends cannot be compared directly. The Canadian Security Intelligence Service (CSIS) asked whether Canada had become more dangerous over five years. The share of telephone respondents who answered yes rose from **26% in 2018 to 49% in 2026**. The CSI comparison covers police-reported crime severity in 2019 and 2025. Other surveys asked about the national crime rate or crime near home.
 
@@ -116,7 +116,7 @@ The danger survey and the CSI cover different periods and measure different thin
 
 The surveys cannot establish how much personal experience, visible disorder or news coverage shaped Canadians’ perceptions. Some concerns are consistent with higher violent CSI and shoplifting rates nationally and higher total CSI in seven provinces and territories in 2025 compared with 2019. The evidence describes associations and reported explanations. [Survey analysis and other comparisons](docs/crime-perception.md) · [Survey observations and source locations](docs/crime-perception-data.csv) · [Justice Canada research review](https://justice.canada.ca/eng/rp-pr/jr/dcppcc-fcppecc/a4/p1.html)
 
-## How can readers reproduce the analysis?
+## Reproducing the analysis
 
 Readers can reproduce the analysis from the committed cleaned data, but rebuilding the historical CSV from raw data requires the original archived export. Run these commands from the repository root.
 

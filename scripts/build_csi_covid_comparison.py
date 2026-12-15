@@ -79,43 +79,17 @@ def comparisons(source):
 
 
 def render_figure(rows):
-    from matplotlib.backends.backend_agg import FigureCanvasAgg
-    from matplotlib.figure import Figure
-    from plot_national_csi import BACKGROUND, GRID, SECONDARY_TEXT, TEXT
+    from csi_style import bars
 
     totals = sorted(
         (row for row in rows if row["measure"] == "Total"),
         key=lambda row: row["change_percent"],
     )
-    labels = [row["geography"].replace("Newfoundland and Labrador", "Newfoundland & Labrador") for row in totals]
-    values = [row["change_percent"] for row in totals]
-    colours = ["#FFD181" if value > 0 else "#82CFEF" for value in values]
-
-    figure = Figure(figsize=(9, 7.7), dpi=150, facecolor=BACKGROUND)
-    FigureCanvasAgg(figure)
-    axes = figure.add_axes((0.31, 0.137, 0.655, 0.705), facecolor=BACKGROUND)
-    figure.text(0.045, 0.934, "Total crime severity, 2019–2025", color=TEXT, fontsize=24, weight="bold")
-    figure.text(0.045, 0.886, "2019 pre-COVID baseline", color=SECONDARY_TEXT, fontsize=15)
-    figure.text(0.045, 0.025, "Source: Statistics Canada, table 35-10-0026-01, July 2026 release",
-                color=SECONDARY_TEXT, fontsize=11)
-
-    bars = axes.barh(labels, values, color=colours, height=0.64)
-    for bar, row, value in zip(bars, totals, values):
-        if row["geography"] == "Canada":
-            bar.set_hatch("//")
-            bar.set_edgecolor(BACKGROUND)
-        offset = 5 if value >= 0 else -5
-        axes.annotate(f"{value:+.1f}%", (value, bar.get_y() + bar.get_height() / 2),
-                      xytext=(offset, 0), textcoords="offset points", color=TEXT, va="center",
-                      ha="left" if value >= 0 else "right", fontsize=11)
-    axes.set_xlim(-36, 36)
-    axes.set_xticks([-30, -20, -10, 0, 10, 20, 30])
-    axes.set_xlabel("Change in total Crime Severity Index (%)", color=TEXT, fontsize=13, labelpad=8)
-    axes.tick_params(colors=TEXT, labelsize=11, length=0, pad=6)
-    axes.spines[:].set_visible(False)
-    axes.axvline(0, color=SECONDARY_TEXT, linewidth=1)
-    axes.set_axisbelow(True)
-    axes.grid(axis="x", color=GRID, linewidth=0.8)
+    figure, _ = bars(
+        "Total crime severity, 2019–2025", "Change from 2019  ·  Hatched bar shows Canada",
+        [row["geography"] for row in totals], [row["change_percent"] for row in totals],
+        range(-30, 31, 10), "Change in total CSI (%)", release="July 2026",
+    )
     figure.savefig(FIGURE)
 
 

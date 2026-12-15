@@ -1,4 +1,4 @@
-# How did Canada’s Crime Severity Index change between 2019 and 2025?
+# How has Canada’s Crime Severity Index changed?
 
 Canada’s police-reported Crime Severity Index (CSI) fell **5.9% from 2019 to 2025**, with a **7.7%** rise in violent CSI and an **11.8%** drop in non-violent CSI. The comparison starts in the last full calendar year before COVID-19 and ends in the latest year available. [Statistics Canada, 2025 release](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm) · [Comparison data](Analysis/data/csi-2019-2025-comparison.csv)
 

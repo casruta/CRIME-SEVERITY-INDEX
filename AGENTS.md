@@ -1,6 +1,6 @@
 # Working in this repository
 
-Follow the [government-data analysis harness](docs/data-analysis-harness.md) and its [tool-selection workflow](docs/TOOL_SELECTION.md). The local bundle is pinned to [upstream revision `2bb18c0`](https://github.com/casruta/DATA-HARNESS/tree/2bb18c03008df3d5050ce65520161edcb7715290). Apply the [public records guide](docs/PUBLIC_RECORDS.md). Use only original Government of Canada or Government of Alberta sources. Record the publisher, table or series, release, geography, reference period, units, and revision status. Flag unresolved differences before publishing.
+Follow the [government-data analysis harness](docs/data-analysis-harness.md) and its [tool-selection workflow](docs/TOOL_SELECTION.md). The local bundle is pinned to [upstream revision `5941b33`](https://github.com/casruta/DATA-HARNESS/tree/5941b334e08571747b5de70d1709d335ba4a6e26). Apply the [public records guide](docs/PUBLIC_RECORDS.md). Use only original Government of Canada or Government of Alberta sources. Record the publisher, table or series, release, geography, reference period, units, and revision status. Flag unresolved differences before publishing.
 
 ## Research goals
 
@@ -17,3 +17,19 @@ Follow the [government-data analysis harness](docs/data-analysis-harness.md) and
 - Make only requested changes. Allow at most two evidence-backed, in-scope fix-and-test attempts. Preserve checks and record changes to inputs. Report verification coverage and unresolved gaps. Have a human confirm source or method changes against the original publication.
 
 Follow the [data report standard](docs/PLAIN_LANGUAGE.md#data-report-structure) for the research README. Preserve its length and explain calculations under Statistical methods. Run `python -B docs/tools/check_structure.py README.md` before publishing.
+
+## Rebuild the analysis
+
+Contributors can reproduce the analysis from the committed cleaned data, but rebuilding the historical CSV from raw data requires the original archived export. Run these commands from the repository root.
+
+```sh
+python -m pip install -r requirements-charts.txt
+python scripts/check_csi_snapshot.py
+python scripts/build_csi_profiles.py --check
+python scripts/build_csi_covid_comparison.py --check
+python -m unittest discover -s tests -v
+python scripts/plot_national_csi.py
+python scripts/build_csi_covid_comparison.py
+```
+
+The [analysis notebook](Analysis/02_Analysis.ipynb) generates Figures 2 and 4–7 and exports the values for each regional panel. Run it in the `Analysis/` directory with pandas installed. Its inputs are the [committed historical CSV](Clean%20Data/crime_severity_cleaned.csv) and [derived provincial comparisons](Analysis/data/csi-provincial-changes.csv). The [source notes](docs/csi-evidence.md) document verification coverage for each release and how to reproduce the pre-COVID extract.

@@ -127,22 +127,6 @@ The danger survey and the CSI cover different periods and measure different thin
 
 In the 2016 National Justice Survey, respondents who had experienced violent crime were 13 percentage points more likely than respondents overall to say the national crime rate had increased. We calculated this gap by subtracting 45% from 58%. [Survey analysis and other comparisons](docs/crime-perception.md) · [Survey observations and source locations](docs/crime-perception-data.csv)
 
-## Reproducibility
-
-Readers can reproduce the analysis from the committed cleaned data, but rebuilding the historical CSV from raw data requires the original archived export. Run these commands from the repository root.
-
-```sh
-python -m pip install -r requirements-charts.txt
-python scripts/check_csi_snapshot.py
-python scripts/build_csi_profiles.py --check
-python scripts/build_csi_covid_comparison.py --check
-python -m unittest discover -s tests -v
-python scripts/plot_national_csi.py
-python scripts/build_csi_covid_comparison.py
-```
-
-The [analysis notebook](Analysis/02_Analysis.ipynb) generates Figures 2 and 4–7 and exports the values for each regional panel. Run it in the `Analysis/` directory with pandas installed. Its inputs are the [committed historical CSV](Clean%20Data/crime_severity_cleaned.csv) and [derived provincial comparisons](Analysis/data/csi-provincial-changes.csv). The [source notes](docs/csi-evidence.md) document verification coverage for each release and how to reproduce the pre-COVID extract.
-
 ## Disclosures
 
 This AI-assisted report uses published aggregate data. The percentage changes are calculations from Statistics Canada’s published indices.

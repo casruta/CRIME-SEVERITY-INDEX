@@ -1,6 +1,6 @@
 # Working in this repository
 
-Follow the [government-data analysis harness](docs/data-analysis-harness.md) and its [tool-selection workflow](docs/TOOL_SELECTION.md). The local bundle is pinned to [upstream revision `5c28456`](https://github.com/casruta/data-analysis-harness/commit/5c2845664cceece4be53b9f3927b3a6f7087586c). Use only original Government of Canada or Government of Alberta sources. Record the publisher, table or series, release, geography, reference period, units, and revision status. Flag unresolved differences before publishing.
+Follow the [government-data analysis harness](docs/data-analysis-harness.md) and its [tool-selection workflow](docs/TOOL_SELECTION.md). The local bundle is pinned to [upstream revision `9d77257`](https://github.com/casruta/data-analysis-harness/commit/9d772574862a42ca96df398d34b33bb66ffe88b5). Apply the [public records guide](docs/PUBLIC_RECORDS.md). Use only original Government of Canada or Government of Alberta sources. Record the publisher, table or series, release, geography, reference period, units, and revision status. Flag unresolved differences before publishing.
 
 ## Research goals
 
@@ -11,6 +11,7 @@ Follow the [government-data analysis harness](docs/data-analysis-harness.md) and
 
 - Start with [CSI sources and verification](docs/csi-evidence.md). Use the retained 1998–2024 snapshot for the historical analysis and the separate July 2026 extract for the approved 2019–2025 comparison. Calculate each comparison from a single release. Get approval before a further refresh or change to the methodology.
 - Publish the full report in [the root README](README.md), including every final chart under `Analysis/plots/` and the methods, source data, and limits of each comparison.
-- Before creating or materially redesigning a presentation, recommend formats for the audience and wait for the user's choice unless already specified. For GitHub charts, follow the harness's dark-theme, legibility, and accessibility checks.
+- Before creating or materially redesigning a presentation, recommend formats for the audience and wait for the user's choice unless already specified. Use Python and the [Velocity White Papers style](docs/DATA_VISUALIZATION_STYLE.md) for all new or regenerated charts, including exploratory figures. Align bar values directly below their categories or in a right-hand column. Keep validated chart inputs under `Clean Data/` separate from raw files. Retain the GitHub legibility and accessibility checks.
+- Run the [independent review workflow](docs/AGENT_WORKFLOW.md) for report revisions. Verify harness updates with `python -B docs/tools/check_release.py`.
 - Run `python scripts/check_csi_snapshot.py`, `python scripts/build_csi_covid_comparison.py --check`, and `python -m unittest discover -s tests -v` from the repository root. For changes to analysis or plots, run the documented build and inspect the affected outputs. Run an affected notebook when editing it. Report reproduction from the committed cleaned snapshot and state whether a raw rebuild was verified.
 - Make only requested changes. Allow at most two evidence-backed, in-scope fix-and-test attempts. Preserve checks and record changes to inputs. Report verification coverage and unresolved gaps. Have a human confirm source or method changes against the original publication.

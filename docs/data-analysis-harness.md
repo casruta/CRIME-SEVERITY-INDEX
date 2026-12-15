@@ -2,48 +2,54 @@
 
 A reusable workflow for data-heavy projects using official Government of Canada and Government of Alberta sources. Apply it to briefings, reports, tables, charts, and exploratory analysis. This guide is independent of the repository's topic, folder layout, and plotting library.
 
+## Publication checks
+
+Use the [claims adapter](templates/claims.md) for endpoint comparisons. Run the [robustness checks](ROBUSTNESS.md) and [critical review](CRITICAL_REVIEW.md) before publication and after revisions. Connect tools/check_release.py to the project build. Stop publication on mismatches, stale files or unresolved flags. Check independent calculations and prose separately.
+
+For changes over time, follow the [annual trend and sample review](ROBUSTNESS.md#review-annual-trends-and-changing-samples). Record source revisions and changes to previous conclusions before publishing an update.
+
 ## Research tool selection
 
 For every research task, follow [the tool-selection guide](TOOL_SELECTION.md). Use the [capability registry](tools/registry.yml) to select relevant tools and record the selection, acceptance checks and escalation decisions in project research notes. Establish tool fitness through [representative pilots](benchmarks/README.md).
 
 ## 1. Define the question and verify the evidence
 
+Apply the [statistical reporting standard](STATISTICAL_REPORTING.md) before choosing a chart or headline.
+
+- Follow the [public records guide](PUBLIC_RECORDS.md) to register sources, check comparability and reproduce headline calculations. Run its offline checker for local snapshots.
 - Identify the decision or question, audience, and requested output. Ask only for missing details that would materially change the result.
 - Use official federal or Alberta government datasets and publications only. Record publisher, URL, exact table, series, or page, release or retrieval date, reference period, geography, units, denominator, and status (actual, estimate, preliminary, revised, forecast, or allocation as applicable).
 - Keep the original observations or an authorized reproducible retrieval method. Record filters, transformations, assumptions, and formulae. Match periods, populations and definitions before comparison. Keep gaps distinct from zeros, and do not guess. Report contradictions or missing evidence; do not publish an unverified claim.
 
 ## 2. Agree on how to present the findings
 
-Before creating or materially redesigning a table, chart, or other presentation:
+For every data analysis, including exploratory work, create figures in Python by default. Follow the [Velocity White Papers style guide](DATA_VISUALIZATION_STYLE.md). Use the shared preset for typography, colours and spacing.
 
-1. Identify the data structure and the comparison it supports: a time trend, group comparison, distribution, relationship, or exact-value lookup. Account for gaps, changing coverage, sample size, and uncertainty where relevant.
-2. Offer two or three viable formats, including a table or plain-language summary when either would work better than a chart. Explain briefly what each option helps the intended audience see and what it obscures. For example, use lines for comparable time series, bars for categories, and tables for exact values or source review.
-3. Recommend one, explain why, and ask the user to choose before producing the presentation. If the user already specified the audience and format, proceed without asking again unless the data cannot support that choice. Scoped evidence review may continue while the choice is pending.
-
-Use this short approval brief:
-
-- **Audience and question:**
-- **Comparison the data supports and material caveat:**
-- **Options and tradeoffs:**
-- **Recommendation and decision needed:**
+1. Identify the question, audience, comparison and limits of the evidence. Start with a single chart for one comparison. Group related charts in one figure when seeing them together helps the reader.
+2. Proceed without asking the user to choose a format again. Follow an explicit request for another format. If the evidence cannot support a meaningful graphic, explain the limitation and show the verified values or gaps.
+3. Keep exploratory graphics with the analysis. For GitHub reports, embed reviewed high-resolution images in the README and link the exact values. A request to explore data does not authorize publication.
 
 ## 3. Build the approved output and make it reproducible
 
-- Save the exact analysis or plotted rows and link them with the methodology. Show units, denominator, time period, price basis or index baseline when relevant, and source notes.
+- Keep validated chart inputs in a dedicated clean-data folder separate from raw sources. Document the row keys, units, missing values and rebuild steps. Save the exact analysis or plotted rows and link them with the methodology. Show units, denominator, time period, price basis or index baseline when relevant, and source notes.
 - Reuse the repository's plotting or reporting tools and shared style. For charts, use readable labels and accessible contrast; pair colour with line style, shapes, or direct labels. Do not connect incompatible series or silently mix actuals and forecasts. Include alt text and an accessible data table or CSV.
-- For charts published in a GitHub README or a dark-themed site, use a shared dark canvas and matching plot area; avoid white backgrounds. Use one sans-serif font, consistent title/label sizes, ample margins, discreet gridlines and a limited palette. Keep ordinary text at 4.5:1 contrast or higher and essential marks at 3:1 or higher against adjacent backgrounds. Distinguish series with patterns, shapes, or labels as well as colour. Inspect the actual static exports at normal and narrow display widths before publishing; use the repository's theme tokens rather than inheriting renderer defaults.
+- Apply the Velocity-based [data visualization style guide](DATA_VISUALIZATION_STYLE.md) to every final chart in a report. Load the [Velocity preset](styles/velocity.mplstyle) when using Matplotlib. Match the guide’s type, colours, chart layout, and export settings in other renderers.
+- Follow the [aligned bar values rule](DATA_VISUALIZATION_STYLE.md#aligned-bar-values) for exploratory and published charts. Check the rendered row or column before release.
 - Keep the analytical data separate from styling. Use the repository's documented build and existing tests. Where applicable, verify that coverage, labels, source fields, and values agree across outputs, then inspect the rendered result at its intended reading size.
 
 ### GitHub README report
 
 When publishing a data analysis on GitHub, use the adopting repository's root `README.md` as the complete report. State the research questions and the answers the evidence supports. Organize the results around those questions and identify any part the available data leaves unresolved.
 
+- Follow the shared [report and table design guidance](DATA_VISUALIZATION_STYLE.md#reports-and-tables) for headings, captions, and tables. Use native Markdown for the report and apply the Velocity fonts and palette to chart exports.
 - Include every final visualization and results table in the README body where it supports a finding. Use a readable static view for an interactive figure and link to its interactive version. Link to notebooks, code, and supporting material for reproduction and additional detail.
 - Give each figure or table an informative title or caption and explain the pattern, comparison, or uncertainty it shows. Provide meaningful alt text for figures and link the exact plotted or tabulated data and its source. State units, coverage, comparison period, and any scale or baseline the reader needs to interpret the result.
 - Write at an academic standard. Identify the dataset, publisher, release, and series, and explain how the sample or coverage, definitions, denominators, transformations, and calculations affect interpretation. Report uncertainty, limitations, and alternative explanations where the design supports them. Distinguish descriptive comparisons and associations from causal estimates.
 - Include enough methods, findings, and limitations for a reader to assess the answers in the README. Link to executable code, data, and any detailed methods or appendices so a reader can reproduce or audit each result.
 
 ### Writing and editorial style
+
+Apply the [plain-language standard](PLAIN_LANGUAGE.md) throughout the report. Write complete sentences in explanatory prose, bullets and captions. Name what changed and what the reader should compare it with. When shortening a passage, keep the context needed to interpret the finding. Test comprehension before publication and after substantive edits.
 
 The text below reproduces the editorial sections of Janak Alford's [Velocity White Papers Volume Two style guide](https://github.com/GovAlta/THE-VELOCITY-WHITE-PAPERS/blob/ab4ce6dea46b9a02c065391797e9ffeefcd1446d/style-guide/01-style-guide.md) under the Government of Alberta's MIT license.
 
@@ -250,10 +256,10 @@ SOFTWARE.
 
 ## 4. Review and hand off
 
-- For a GitHub report, check the rendered README against the final figure inventory and research questions. Verify that every final visualization appears in the report and that its interpretation, data, source, and limitation links work.
+- For a GitHub report, check the rendered README against the final figure inventory and research questions. Verify that every final visualization appears in the report and that its interpretation, data, source, and limitation links work. Check the rendered figures against the [visualization style guide](DATA_VISUALIZATION_STYLE.md#export-and-publication).
 - Fix only authorized, evidence-backed issues. Rerun the failing check after each fix, with at most two corrective attempts. Stop if evidence is missing or conflicting, or the fix would require an unapproved change to inputs or methodology or a weaker test.
 - Report what changed, what passed, and what remains unverified. Have a human reviewer confirm changed source values or methods against the original publication. Passing tests are not proof that the correct source or methodology was selected.
 
 ## Adopt this guide in another repository
 
-Copy this guide together with `TOOL_SELECTION.md`, `tools/registry.yml` and `benchmarks/README.md`, preserving their relative paths. Link the guide and tool-selection workflow from the destination repository’s root `AGENTS.md`. Keep these details local instead of changing the guide: the source snapshot and evidence paths, approved scopes and definitions, build and test commands, preferred rendering tools, output locations, and review requirements. Reuse the destination repository's existing checks before adding new ones.
+Copy this guide together with `DATA_VISUALIZATION_STYLE.md`, `styles/velocity.mplstyle`, `TOOL_SELECTION.md`, `tools/registry.yml`, `PUBLIC_RECORDS.md`, `tools/sources.csv`, `tools/check_sources.py`, and `benchmarks/README.md`, preserving their relative paths. Link the guide and tool-selection workflow from the destination repository’s root `AGENTS.md`. Keep these details local instead of changing the guide: the source snapshot and evidence paths, approved scopes and definitions, build and test commands, preferred rendering tools, output locations, and review requirements. Reuse the destination repository's existing checks before adding new ones.

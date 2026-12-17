@@ -25,3 +25,17 @@ The independent PR reviewer flagged the contrast at line 109 because it could im
 The reader had seen the corresponding French survey line before this repeat outline review and reported no remaining blocker.
 
 > Canada’s police-reported CSI fell 5.9% between 2019 and 2025, while violent CSI rose 7.7% and non-violent CSI fell 11.8%. Total CSI rose in seven provinces and territories and fell in six. The trend depends on the period and release used. Fewer break-ins contributed most to the 2024–2025 decline, but this cannot explain the full six-year change. The danger survey and CSI differ in meaning and time frame, so their trends cannot be compared directly.
+
+## Attribution review, 17 December 2026
+
+The [current outline](csi-openings.txt) uses the pinned checker in this repository. Earlier reviews above refer to earlier drafts and their line numbers. The English article grew from 1,882 to 1,955 whitespace-separated words. All 42 link destinations in the incoming draft, including the seven chart paths, are unchanged.
+
+An independent AI reader summarized the draft from its opening sentences.
+
+> Canada’s police-reported total CSI fell 5.9% from 2019 to 2025 as non-violent CSI fell 11.8% and violent CSI rose 7.7%, with increases in seven jurisdictions, and the national result depends on the comparison years and release and does not measure how safe people feel.
+
+The reader identified a risk that the national danger estimates and recorded crime might appear directly comparable. In line 120, the author explains why different measures and dates prevent a direct comparison. Lines 19 and 27 separate the police services that report incidents, Statistics Canada’s publication of the indices and the author’s calculations. On rereading, the reader confirmed that the distinction between perceptions and reported crime was clear. The verifier confirmed the attributions and figures. Line 27 specifies that the calculations use the published index values before rounding the results.
+
+I checked the [survey source records](crime-perception.md#survey-results) against the original publications. The CSIS report names EKOS Research Associates in its supplier information and describes the 2026 sample in Summary B. Table 3 separates telephone responses from online responses. The National Justice Survey cover names EKOS and the Department of Justice Canada. Its methods section describes the 4,200 respondents and its questionnaire identifies ages under QAGEY. Statistics Canada’s 2019 survey description defines the population aged 15 and older living outside institutions. Table 8, note 3, excludes respondents who had lived in the neighbourhood too briefly to assess change.
+
+I used the existing archive, profile and comparison checks to preserve both release vintages. They confirmed 159 archived observations and 42 comparisons from the retained inputs. The original historical export remains unavailable, so this review did not reconstruct the historical CSV from raw data.

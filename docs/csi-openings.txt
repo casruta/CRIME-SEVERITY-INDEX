@@ -1,22 +1,24 @@
-3. Canada’s police-reported Crime Severity Index (CSI) fell 5.9% from 2019 to 2025, with a 7.7% rise in violent CSI and an 11.8% drop in non-violent CSI.
-7. Total CSI rose in seven provinces and territories and fell in six between 2019 and 2025.
-9. Surveys about danger in Canada and crime near home measure different concerns.
-15. Comparing 2019 and 2025 within one release keeps revisions from distorting the difference.
-16. Statistics Canada revised Canada’s 2024 total CSI from 77.9 to 78.8 between its July 2025 and July 2026 releases.
-17. The CSI gives more weight to serious offences and accounts for population size.
-18. Comparing 2019 and 2025 cannot establish what caused the changes.
-24. Canada’s total CSI fell from 79.7 in 2019 to 75.0 in 2025, with a dip in 2020 and a rebound through 2023.
-28. From 2019 to 2025, Nunavut had the largest increase in total CSI (+24.8%) and Alberta the largest decrease (−24.7%).
-47. From 2019 to 2025, British Columbia’s total CSI fell 11.1% while its violent CSI rose 7.2%.
-53. In the July 2025 archive, Canada’s 2024 total CSI was 34.5% below 1998, 16.4% above 2014 and 4.1% below 2023.
-57. Canada’s violent CSI rose from 70.7 to 99.9 between 2014 and 2024, while non-violent CSI rose from 65.4 to 69.8.
-61. From 1998 to 2024, Canada’s non-violent CSI fell from 126.9 to 69.8, while violent CSI rose from 97.8 to 99.9.
-67. Between 2019 and 2024, total CSI fell 20.5% in Alberta and rose 25.1% in Newfoundland and Labrador in the archived series.
-71. In the archived 2024 ranking, total CSI ranged from 60.7 in Ontario to 526.9 in the Northwest Territories.
-91. Total CSI fell in ten of 13 provinces and territories between 2000 and 2024, but rose in all 13 between 2014 and 2024.
-95. Fewer break-ins contributed most to Canada’s CSI decline from 2024 to 2025.
-105. The published annual contributions for 2025 cannot tell us how much each offence contributed to the CSI change from 2019 to 2025.
-109. The danger survey and the CSI cover different periods and measure different things, so their trends cannot be compared directly.
-117. The surveys cannot establish how much personal experience, visible disorder or news coverage shaped Canadians’ perceptions.
-121. Readers can reproduce the analysis from the committed cleaned data, but rebuilding the historical CSV from raw data requires the original archived export.
-133. The analysis notebook generates Figures 2 and 4–7 and exports the values for each regional panel.
+5. Canada’s police-reported Crime Severity Index (CSI) fell 5.9% from 2019 to 2025.
+9. Canada’s violent CSI rose 7.7% while its non-violent CSI fell 11.8%.
+10. Total CSI rose in seven provinces and territories and fell in six.
+11. Nunavut recorded the largest increase (+24.8%) and Alberta the largest decrease (−24.7%).
+15. The national decline masks differences across regions and offences.
+19. Police services report incidents to Statistics Canada through the Uniform Crime Reporting Survey.
+21. Statistics Canada revised Canada’s 2024 total CSI from 77.9 to 78.8 between its July 2025 and July 2026 releases.
+25. The CSI gives more weight to serious offences and accounts for population size.
+27. I calculated changes within each release using the published index values before rounding the results.
+29. To compare perceptions of danger in Canada in 2018 and 2026, I used only telephone responses.
+35. Canada’s total CSI fell from 79.7 in 2019 to 75.0 in 2025, with a dip in 2020 and a rebound through 2023.
+39. From 2019 to 2025, Nunavut had the largest increase in total CSI (+24.8%) and Alberta the largest decrease (−24.7%).
+58. From 2019 to 2025, British Columbia’s total CSI fell 11.1% while its violent CSI rose 7.2%.
+64. In the July 2025 archive, Canada’s 2024 total CSI was 34.5% below 1998, 16.4% above 2014 and 4.1% below 2023.
+68. Canada’s violent CSI rose from 70.7 to 99.9 between 2014 and 2024, while non-violent CSI rose from 65.4 to 69.8.
+72. From 1998 to 2024, Canada’s non-violent CSI fell from 126.9 to 69.8, while violent CSI rose from 97.8 to 99.9.
+78. Between 2019 and 2024, total CSI fell 20.5% in Alberta and rose 25.1% in Newfoundland and Labrador in the archived series.
+82. In the archived 2024 ranking, total CSI ranged from 60.7 in Ontario to 526.9 in the Northwest Territories.
+102. Total CSI fell in ten of 13 provinces and territories between 2000 and 2024, but rose in all 13 between 2014 and 2024.
+106. Statistics Canada identified fewer break-ins as the main contributor to Canada’s CSI decline from 2024 to 2025.
+116. The rates show how often police recorded each offence per 100,000 people.
+120. The national danger survey and the CSI cover different periods and measure different things, so I cannot compare their trends directly.
+128. In the 2016 National Justice Survey, respondents who had experienced violent crime were 13 percentage points more likely than respondents overall to say the national crime rate had increased.
+132. This AI-assisted report uses published aggregate data.

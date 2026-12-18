@@ -2,31 +2,31 @@
 
 ## Abstract
 
-Canada’s police-reported Crime Severity Index (CSI) fell **5.9% from 2019 to 2025**. I compared the total, violent and non-violent indices for Canada and all 13 provinces and territories using one Statistics Canada release. [Statistics Canada, 2025 data released in July 2026](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm) · [Comparison data](Analysis/data/csi-2019-2025-comparison.csv)
+Canada’s police-reported Crime Severity Index (CSI) fell **5.9% from 2019 to 2025**. The index reflects both how many offences police record relative to the population and how serious those offences are. I compared the total, violent and non-violent indices for Canada and all 13 provinces and territories using one Statistics Canada release. [Statistics Canada, 2025 data released in July 2026](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm) · [Comparison data](Analysis/data/csi-2019-2025-comparison.csv)
 
 ## Key findings
 
 - Canada’s violent CSI rose **7.7%** while its non-violent CSI fell **11.8%**.
-- Total CSI rose in seven provinces and territories and fell in six.
-- Nunavut recorded the largest increase **(+24.8%)** and Alberta the largest decrease **(−24.7%)**.
+- The total CSI rose in five provinces and two territories. It fell in the other five provinces and in Yukon.
+- Nunavut recorded the largest percentage increase in total CSI **(+24.8%)** and Alberta the largest decrease **(−24.7%)**.
 
 ## Introduction
 
-The national decline masks differences across regions and offences. I compare 2019, the last full calendar year before COVID-19, with 2025. I also examine longer trends and compare how survey respondents judged danger in Canada, the national crime rate and crime in their neighbourhoods.
+British Columbia, Saskatchewan, Manitoba and Yukon shared the national pattern. In each, the total CSI fell while the violent CSI rose. I compared 2019, the last full calendar year before COVID-19, with 2025 and then looked at longer trends. I also examined three survey questions about danger in Canada, the national crime rate and crime in people’s own neighbourhoods.
 
 ## Data sources
 
-Police services report incidents to Statistics Canada through the Uniform Crime Reporting Survey. I used Statistics Canada’s July 22, 2026 release for both 2019 and 2025. Table 35-10-0026-01 provides 84 observations across 14 geographies, three indices and two years. [Published table](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601) · [Source extract](Analysis/data/statcan-csi-2019-2025.csv)
+Police services report incidents to Statistics Canada through the Uniform Crime Reporting Survey. For both 2019 and 2025, I used Table 35-10-0026-01 from the July 22, 2026 release. The table gave me 84 observations across the two years, with three indices each for Canada, the ten provinces and the three territories. [Published table](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601) · [Source extract](Analysis/data/statcan-csi-2019-2025.csv)
 
 Statistics Canada revised Canada’s 2024 total CSI from 77.9 to 78.8 between its July 2025 and July 2026 releases. Figures 2–7 use only the archived July 22, 2025 release, covering 1998–2024 nationally. The regional comparisons start in 2000 so every province and territory has a common period after Nunavut separated from the Northwest Territories. [Historical source checks](docs/csi-evidence.md) · [Territorial definitions](https://www150.statcan.gc.ca/n1/pub/85-002-x/2016001/article/14642-eng.htm) · [Revised national series](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/cg-a001-eng.htm)
 
 ## Statistical methods
 
-The CSI gives more weight to serious offences and accounts for population size. Statistics Canada derives the weights from sentencing data. It adds up weighted police-reported incidents, divides by the July 1 population estimate and expresses the result relative to Canada in **2006 = 100**. [CSI methodology](https://www.statcan.gc.ca/en/statistical-programs/document/3302_D16_V1)
+A serious offence counts more toward the CSI than a minor one. Statistics Canada uses sentencing data to assign a weight to each type of offence. It adds up the weighted counts and divides the total by the July 1 population estimate. For each index, Statistics Canada sets the Canadian value in **2006 to 100**. [CSI methodology](https://www.statcan.gc.ca/en/statistical-programs/document/3302_D16_V1)
 
-I calculated changes within each release using the published index values before rounding the results. I subtracted the earlier index from the later index to get the change in points. I divided that difference by the earlier index and multiplied by 100 to get the percentage change. For example, Alberta’s index fell 15.66 points from 2000 to 2024. Dividing 15.66 by the starting value of 111.29 gives a decline of 14.1% after conversion to a percentage and rounding.
+I calculated each change from a single release and rounded only the result. I subtracted the starting index from the final index to find the change in points. For the percentage change, I divided that difference by the starting index and multiplied by 100. In Alberta, for example, the total CSI fell from 111.29 in 2000 to 95.63 in 2024. The decline of 15.66 points amounts to 14.1% of the starting value.
 
-To compare perceptions of danger in Canada in 2018 and 2026, I used only telephone responses. I reported the combined 2026 telephone and online result separately. Subtracting one survey percentage from another gives the difference in percentage points. [Survey evidence and design](docs/crime-perception.md)
+I used only telephone responses to compare perceptions of danger in Canada in 2018 and 2026. I reported the combined 2026 telephone and online result separately. I subtracted the earlier percentage from the later one to measure the change in percentage points. [Survey evidence and design](docs/crime-perception.md)
 
 ## Results
 
@@ -38,7 +38,7 @@ Canada’s total CSI fell from **79.7 in 2019 to 75.0 in 2025**, with a dip in 2
 
 **Figure 1.** From 2019 to 2025, Nunavut had the largest increase in total CSI **(+24.8%)** and Alberta the largest decrease **(−24.7%)**. Newfoundland and Labrador and the Northwest Territories had the next largest increases. The hatched bar shows Canada’s percentage change. The table gives totals and component changes from the same release. [Figure and table data](Analysis/data/csi-2019-2025-comparison.csv) · [2025 data, Table 3](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/t003a-eng.htm)
 
-| Geography | 2019 total CSI | 2025 total CSI | Total change | Violent change | Non-violent change |
+| Geography | 2019 total CSI | 2025 total CSI | Total CSI change | Violent CSI change | Non-violent CSI change |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Canada | 79.7 | 75.0 | −5.9% | +7.7% | −11.8% |
 | Northwest Territories | 394.5 | 485.9 | +23.2% | +13.2% | +28.8% |
@@ -105,7 +105,7 @@ From 2019 to 2025, British Columbia’s total CSI fell **11.1%** while its viole
 
 Statistics Canada identified fewer break-ins as the main contributor to Canada’s CSI decline from **2024 to 2025**. The police-reported rate of breaking and entering fell in all provinces and territories. More shoplifting of $5,000 or under partly offset the national decline. The table compares 2019 and 2025 rates from one release in incidents per 100,000 people. [Latest annual analysis](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm) · [Source table and downloadable data](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/cg-a004-eng.htm)
 
-| Selected police-reported offence | 2019 rate | 2025 rate |
+| Selected police-reported offence | 2019 incidents per 100,000 people | 2025 incidents per 100,000 people |
 | --- | ---: | ---: |
 | Breaking and entering | 429 | 264 |
 | Motor vehicle theft | 231 | 201 |
@@ -113,19 +113,19 @@ Statistics Canada identified fewer break-ins as the main contributor to Canada�
 | Shoplifting of $5,000 or under | 373 | 502 |
 | Other theft of $5,000 or under | 1,129 | 805 |
 
-The rates show how often police recorded each offence per 100,000 people. The [offence evidence notes](docs/csi-offence-evidence.md) distinguish these rates from the weighted contributions to the annual CSI change.
+The table shows how often police recorded each offence per 100,000 people. These rates alone cannot tell me how much each offence contributed to the six-year change in the CSI. That calculation also requires [offence counts, severity weights and population estimates](docs/csi-offence-evidence.md).
 
 ### Perceptions and recorded crime
 
-The national danger survey and the CSI cover different periods and measure different things, so I cannot compare their trends directly. The Canadian Security Intelligence Service (CSIS) commissioned research on whether Canadians felt their country had become more dangerous over five years. Among telephone respondents, the share who said Canada was more dangerous rose from **26% in 2018 to 49% in 2026**. The CSI comparison covers the severity of police-reported crime in 2019 and 2025.
+The share of telephone respondents who said Canada had become more dangerous rose from **26% in 2018 to 49% in 2026**. The Canadian Security Intelligence Service (CSIS) commissioned the 2026 survey. In both years, the question asked about danger in general over the previous five years. I can’t compare those answers directly with changes in police-reported crime severity between 2019 and 2025.
 
 | Survey and measure | Result | Scope and uncertainty |
 | --- | --- | --- |
 | CSIS, overall danger in Canada over five years | **26%** said more dangerous in the 2018 telephone sample and **49%** in the 2026 telephone sample, a difference of 23 percentage points. The combined 2026 sample reported **52%**. | In January 2026, EKOS Research Associates surveyed 2,051 Canadian adults by telephone or online for CSIS. The question covered danger broadly. Only the telephone samples are comparable across the two years. [Chart 1 and Table 3](https://epe.lac-bac.gc.ca/100/200/301/pwgsc-tpsgc/por-ef/canadian_security_intelligence_service/2026/074-25-e/074-25_report.html?nodisclaimer=1) |
-| 2016 National Justice Survey, national crime rate over five years | **45%** said the rate had increased. That rose to **58%** among people who reported experiencing violent crime. | EKOS Research Associates surveyed 4,200 Canadian adults online or on paper for Justice Canada. The difference shows an association. I found no later directly comparable question about the national crime rate in the sources I reviewed. [Question Q1A](https://publications.gc.ca/collections/collection_2018/jus/J4-52-2017-eng.pdf#page=27) |
+| 2016 National Justice Survey, national crime rate over five years | **45%** of all respondents said the rate had increased, compared with **58%** of those who reported experiencing violent crime. | EKOS Research Associates surveyed 4,200 Canadian adults online or on paper for Justice Canada. I found no later directly comparable question about the national crime rate in the sources I reviewed. [Question Q1A](https://publications.gc.ca/collections/collection_2018/jus/J4-52-2017-eng.pdf#page=27) |
 | 2019 General Social Survey, crime in one’s neighbourhood over five years | **19.1%** said it had increased (95% CI 18.3–20.0%). **73.6%** said it had stayed the same (95% CI 72.6–74.6%). | Statistics Canada surveyed people aged 15 and older living outside institutions. It weighted the results and excluded those who said they had lived in their neighbourhood too briefly to judge. [Statistics Canada, Table 8](https://www150.statcan.gc.ca/n1/pub/85-002-x/2021001/article/00014/tbl/tbl08-eng.htm) |
 
-In the 2016 National Justice Survey, respondents who had experienced violent crime were 13 percentage points more likely than respondents overall to say the national crime rate had increased. I calculated this gap by subtracting 45% from 58%. [Survey analysis and other comparisons](docs/crime-perception.md) · [Survey observations and source locations](docs/crime-perception-data.csv)
+In the 2016 National Justice Survey, respondents who reported experiencing violent crime were more likely to say the national crime rate had risen. Their share (58%) exceeded the overall share (45%) by 13 percentage points. The survey cannot establish whether that experience changed their views. [Survey analysis and other comparisons](docs/crime-perception.md) · [Survey observations and source locations](docs/crime-perception-data.csv)
 
 ## Disclosures
 

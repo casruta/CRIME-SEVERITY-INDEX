@@ -39,3 +39,11 @@ The reader identified a risk that the national danger estimates and recorded cri
 I checked the [survey source records](crime-perception.md#survey-results) against the original publications. The CSIS report names EKOS Research Associates in its supplier information and describes the 2026 sample in Summary B. Table 3 separates telephone responses from online responses. The National Justice Survey cover names EKOS and the Department of Justice Canada. Its methods section describes the 4,200 respondents and its questionnaire identifies ages under QAGEY. Statistics Canada’s 2019 survey description defines the population aged 15 and older living outside institutions. Table 8, note 3, excludes respondents who had lived in the neighbourhood too briefly to assess change.
 
 I used the existing archive, profile and comparison checks to preserve both release vintages. They confirmed 159 archived observations and 42 comparisons from the retained inputs. The original historical export remains unavailable, so this review did not reconstruct the historical CSV from raw data.
+
+## Review of terminology and meaning in both languages
+
+An independent AI reader read the openings first and then checked the complete English and French drafts. The reader understood the comparison as follows.
+
+> From 2019 to 2025, Canada’s police-reported Crime Severity Index fell 5.9% as its violent component rose 7.7% and its non-violent component fell 11.8%. The survey results describe perceptions.
+
+A separate AI verifier checked the wording against the retained records. The retained 2019 and 2025 values show that five provinces and two territories recorded increases. The two percentages in the 2016 survey compare all respondents with a subset at the same date. The historical checks use the retained cleaned snapshot because the original archived export remains unavailable.

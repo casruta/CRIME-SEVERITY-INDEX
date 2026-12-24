@@ -1,0 +1,11 @@
+cd6b8e1aa54ec5ca17cb57f06612ec85c607c97d  Analysis/data/csi-2019-2025-comparison.csv
+2757d35d8eac07602c2354fc6ef2cc5782353ee2  Analysis/data/csi-provincial-changes.csv
+770680ff01adef13817e5c842610f6f6feca5cfd  Analysis/data/csi-regional-trends.csv
+5e64e006d3cffa19126aece36d5688d0647c45c0  Analysis/data/statcan-csi-2019-2025.csv
+99bfb9f7bfe9667a9c4caf5b2cced80ab7476e07  Analysis/plots/06_national_csi_series.csv
+2ffe559fa40210442bd65739693962e3049985ec  Clean Data/crime_severity_cleaned.csv
+429810a93186e4487aa8eeb1d3a2e14d0389c2f3  docs/crime-perception-data.csv
+313c17e728b49d9c2248a6eb7560b4efa455110f  docs/tools/sources.csv
+d62b22afa17f6298888c4dc54665646a972e9276  tests/fixtures/csi-profile-indicators-2024.csv
+097a7d91d5371968476dc52126fc2c71d0836881  tests/fixtures/statcan-2024-csi-chart1.csv
+6369b869c592fd5e11b051b0d5dcdf87d0bb91e4  tests/fixtures/statcan-2024-csi-chart3.csv

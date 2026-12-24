@@ -33,3 +33,7 @@ python scripts/build_csi_covid_comparison.py
 ```
 
 The [analysis notebook](Analysis/02_Analysis.ipynb) generates Figures 2 and 4–7 and exports the values for each regional panel. Run it in the `Analysis/` directory with pandas installed. Its inputs are the [committed historical CSV](Clean%20Data/crime_severity_cleaned.csv) and [derived provincial comparisons](Analysis/data/csi-provincial-changes.csv). The [source notes](docs/csi-evidence.md) document verification coverage for each release and how to reproduce the pre-COVID extract.
+
+## Data changes
+
+GitHub fails any change to a data file that is not in the [approved list](.github/approved-data.txt). Never edit that list or run `python .github/scripts/check_data.py --approve` until Casper has approved that specific data change. When asking, name each file, the old and new values, and the source. Do not merge a change that touches the list without that approval.

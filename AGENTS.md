@@ -9,6 +9,7 @@ Follow the [government-data analysis harness](docs/data-analysis-harness.md) and
 
 ## Verification and publication
 
+- Read the [data guide](Clean%20Data/README.md) for each file's columns, source and known problems. Run `python scripts/explore_data.py --check` before using the data.
 - Start with [CSI sources and verification](docs/csi-evidence.md). Use the retained 1998–2024 snapshot for the historical analysis and the separate July 2026 extract for the approved 2019–2025 comparison. Calculate each comparison from a single release. Get approval before a further refresh or change to the methodology.
 - Publish the full report in [the root README](README.md), including every final chart under `Analysis/plots/` and the methods, source data, and limits of each comparison.
 - Before creating or materially redesigning a presentation, recommend formats for the audience and wait for the user's choice unless already specified. Use Python and the [Velocity White Papers style](docs/DATA_VISUALIZATION_STYLE.md) for all new or regenerated charts, including exploratory figures. Align bar values directly below their categories or in a right-hand column. Keep validated chart inputs under `Clean Data/` separate from raw files. Retain the GitHub legibility and accessibility checks.

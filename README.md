@@ -16,7 +16,7 @@ British Columbia, Saskatchewan, Manitoba and Yukon shared the national pattern. 
 
 ## Data sources
 
-Police services report incidents to Statistics Canada through the Uniform Crime Reporting Survey. For both 2019 and 2025, I used Table 35-10-0026-01 from the July 22, 2026 release. The table gave me 84 observations across the two years, with three indices each for Canada, the ten provinces and the three territories. [Published table](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601) · [Source extract](Analysis/data/statcan-csi-2019-2025.csv)
+Police services report incidents to Statistics Canada through the Uniform Crime Reporting Survey. For both 2019 and 2025, I used Table 35-10-0026-01 from the July 22, 2026 release. The table gave me 84 observations across the two years, with three indices each for Canada, the ten provinces and the three territories. [Published table](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601) · [Source extract](Analysis/data/statcan-csi-2019-2025.csv) · [Data guide](Clean%20Data/README.md)
 
 Statistics Canada revised Canada’s 2024 total CSI from 77.9 to 78.8 between its July 2025 and July 2026 releases. Figures 2–7 use only the archived July 22, 2025 release, covering 1998–2024 nationally. The regional comparisons start in 2000 so every province and territory has a common period after Nunavut separated from the Northwest Territories. [Historical source checks](docs/csi-evidence.md) · [Territorial definitions](https://www150.statcan.gc.ca/n1/pub/85-002-x/2016001/article/14642-eng.htm) · [Revised national series](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/cg-a001-eng.htm)
 
